@@ -1,0 +1,62 @@
+{
+  "moons1": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 1.0,
+      "test_acc": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "GCN",
+      "train_acc": 0.9971,
+      "test_acc": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.9986,
+      "test_acc": 1.0,
+      "test_f1": 1.0
+    }
+  ],
+  "spiral1": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 1.0,
+      "test_acc": 0.9967,
+      "test_f1": 0.9967
+    },
+    {
+      "model": "GCN",
+      "train_acc": 0.9986,
+      "test_acc": 0.9933,
+      "test_f1": 0.9933
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.9971,
+      "test_acc": 0.99,
+      "test_f1": 0.99
+    }
+  ],
+  "halfkernel": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 1.0,
+      "test_acc": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "GCN",
+      "train_acc": 1.0,
+      "test_acc": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.9857,
+      "test_acc": 0.97,
+      "test_f1": 0.97
+    }
+  ]
+}

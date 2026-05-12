@@ -1,0 +1,62 @@
+{
+  "Cora": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 1.0,
+      "test_acc": 0.9077,
+      "test_f1": 0.9072
+    },
+    {
+      "model": "GCN",
+      "train_acc": 0.9852,
+      "test_acc": 0.8893,
+      "test_f1": 0.8893
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.9398,
+      "test_acc": 0.8918,
+      "test_f1": 0.8931
+    }
+  ],
+  "CiteSeer": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 0.9996,
+      "test_acc": 0.7558,
+      "test_f1": 0.7528
+    },
+    {
+      "model": "GCN",
+      "train_acc": 0.9601,
+      "test_acc": 0.7487,
+      "test_f1": 0.7477
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.8741,
+      "test_acc": 0.7728,
+      "test_f1": 0.7655
+    }
+  ],
+  "PubMed": [
+    {
+      "model": "GraphSAGE (Baseline)",
+      "train_acc": 0.9199,
+      "test_acc": 0.8944,
+      "test_f1": 0.8943
+    },
+    {
+      "model": "GCN",
+      "train_acc": 0.8844,
+      "test_acc": 0.8791,
+      "test_f1": 0.8791
+    },
+    {
+      "model": "GAT",
+      "train_acc": 0.8662,
+      "test_acc": 0.8595,
+      "test_f1": 0.8591
+    }
+  ]
+}
