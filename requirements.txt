@@ -1,0 +1,13 @@
+# Core
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# PyTorch — install manually from https://pytorch.org/get-started/locally/
+# matching your CUDA version before running pip install -r requirements.txt
+torch
+torchvision
+
+# PyTorch Geometric
+torch-geometric
